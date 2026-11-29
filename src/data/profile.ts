@@ -27,12 +27,12 @@ export const navItems: NavItem[] = [
 export const personalInfo = {
   name: "Sanesh Kumar",
   positioning:
-    "Full Stack Developer | AI-Enabled Applications | Business Web Systems",
+    "Full Stack Developer in Bihar | AI Applications | Business Web Systems",
   headline: "Engineering ideas into meaningful digital experiences.",
   subheadline:
-    "I build websites, full-stack applications and AI-powered systems that help businesses turn ideas into practical digital products.",
+    "I am a Full Stack Developer and Freelance Web Developer based in Bihar, India. I engineer school websites, custom admin dashboards, and AI-enabled web applications for businesses, founders, and educational institutions.",
   photo: "/sanesh-editorial.png",
-  availability: "Available for freelance projects",
+  availability: "Available for freelance projects in India & remote worldwide",
   location: "Bihar, India · Working Remotely",
   email: "sanesh7644@gmail.com",
   education: "B.Tech in Computer Science & Engineering",
@@ -76,17 +76,17 @@ export const processSteps: ProcessStep[] = [
 ];
 
 export const aboutContent = {
-  lead: "I am pursuing a B.Tech in Computer Science & Engineering (2023–2027) at Government Engineering College, Lakhisarai, with a focus on building complete web systems.",
+  lead: "I am a Full Stack Developer based in Bihar, India, pursuing a B.Tech in Computer Science & Engineering (2023–2027) at Government Engineering College, Lakhisarai, while delivering freelance web systems for clients and institutions.",
   paragraphs: [
-    "I develop the frontend, backend, APIs, and database integrations needed to make your application work reliably in day-to-day operations.",
-    "From a school website and administrative portal used by an institution of over 3,000 students to AI-enabled applications and real-time platforms, I focus on clear communication and dependable delivery.",
+    "My engineering work spans the full lifecycle of modern web development—from responsive interfaces and custom admin dashboards to high-throughput REST APIs, secure database models, and cloud deployments.",
+    "From engineering the official CBSE school website and administrative portal for S.S. Global Public School (serving 3,000+ students) to architecting AI-powered platforms like ApplyHub and InterviewCoach AI, I deliver dependable software with clear communication and full code ownership.",
   ],
   coreCapabilities: [
-    "Websites & Content Management",
-    "Custom Admin Dashboards",
-    "User Roles & Authentication",
-    "REST APIs & Databases",
-    "AI & LLM Integrations",
+    "School Websites & Educational Portals",
+    "Custom Admin Dashboards & RBAC",
+    "Full-Stack Web Development",
+    "AI Application Development & LLMs",
+    "REST APIs & Database Architecture",
     "Cloud Deployment & Maintenance",
   ],
 } as const;

@@ -42,16 +42,16 @@ export const projects: ProjectItem[] = [
     title: "S.S. Global Public School",
     repoName: "ss_globle_public_school",
     subtitle:
-      "Official school website, administrative dashboard, and educational CMS for a CBSE-affiliated English-medium school.",
-    category: "Educational Website & CMS",
+      "Official CBSE school website and custom administrative dashboard built by a school website developer in India for an institution of 3,000+ students.",
+    category: "School Website & Custom Admin CMS",
     status: "In Real-World Operation",
     clientContext: "CBSE-Affiliated · 3,000+ Enrolled Students",
     intendedUsers:
-      "School administrators and staff manage notices, events, and records through the admin dashboard; parents, students, and prospective families use the public website.",
+      "School administrators and staff manage notices, events, and records through the custom admin dashboard; parents, students, and prospective families use the public website.",
     personalImplementation:
-      "Designed and built the complete website, administrative dashboard, Express REST API, MongoDB Atlas database, Cloudinary media uploads, security middleware, and on-page SEO.",
+      "Designed and built the complete school website, custom administrative dashboard, Express REST API, MongoDB Atlas database, Cloudinary media uploads, security middleware, and on-page SEO.",
     screenshotPlaceholder:
-      "Screenshots of the S.S. Global Public School public portal and admin dashboard.",
+      "Screenshots of the S.S. Global Public School public portal and custom admin dashboard.",
     image: "/school.png",
     screenshotSlots: [
       {
@@ -61,7 +61,7 @@ export const projects: ProjectItem[] = [
       },
       {
         filename: "/school_dashboard.png",
-        label: "Administrative Dashboard",
+        label: "Custom Admin Dashboard",
         dimensions: "1440×900",
       },
       {
@@ -71,9 +71,9 @@ export const projects: ProjectItem[] = [
       },
     ],
     problem:
-      "S.S. Global Public School, a CBSE-affiliated English-medium institution with more than 3,000 enrolled students, needed a clear public website and an internal system to replace manual notice sharing and scattered records.",
+      "S.S. Global Public School, a CBSE-affiliated English-medium institution with more than 3,000 enrolled students, needed a clear public website and an internal management system to replace manual notice sharing and scattered records.",
     solution:
-      "Built a responsive school website paired with an administrative dashboard and educational CMS so school staff can publish notices, manage events and galleries, and update academic content without developer help.",
+      "Built a responsive school website paired with a custom administrative dashboard and educational CMS so school staff can publish notices, manage events and galleries, and update academic content without ongoing developer help.",
     architecture:
       "React 18 and Tailwind CSS frontend connected to a Node.js and Express REST API, MongoDB Atlas database, Cloudinary media delivery, and Docker Compose setup.",
     decisions: [
@@ -117,13 +117,13 @@ export const projects: ProjectItem[] = [
     title: "AmbuRoute",
     repoName: "LifeLane",
     subtitle:
-      "Emergency ambulance routing and real-time road awareness platform connecting drivers and nearby motorists.",
-    category: "Real-Time Web Application",
+      "Emergency ambulance routing platform and custom dispatcher admin dashboard coordinating real-time transit and trauma hospital readiness.",
+    category: "Real-Time Web Application & Admin Portal",
     status: "Live Demo",
     intendedUsers:
       "Authorized ambulance drivers (route dispatch and nearby hospital lookup) and public motorists (live corridor alerts and road-condition updates).",
     personalImplementation:
-      "Built the React 19 and Leaflet map interface, Express 5 REST and Socket.io backend, Google OAuth 2.0 login, Web Push notifications, and cloud deployment.",
+      "Built the React 19 and Leaflet map interface, Express 5 REST and Socket.io backend, custom dispatcher admin dashboard, Google OAuth 2.0 login, Web Push notifications, and cloud deployment.",
     screenshotPlaceholder:
       "Screenshot of the AmbuRoute corridor map and dispatch interface.",
     image: "/amburoute.png",
@@ -177,13 +177,13 @@ export const projects: ProjectItem[] = [
     title: "ApplyHub",
     repoName: "APPLYHUB",
     subtitle:
-      "AI-powered job aggregator, ATS resume compatibility analyzer, and application tracker.",
-    category: "AI-Enabled Web Application",
+      "AI application and ATS resume compatibility analyzer with custom application tracking dashboards and multi-LLM fallback routing.",
+    category: "AI Application & Custom Admin Dashboard",
     status: "Live Application",
     intendedUsers:
       "Job seekers and students searching across multiple job boards and checking how well their resume matches a job description.",
     personalImplementation:
-      "Built the React 19 and Recharts frontend, Express 5 API, parallel multi-provider job aggregation, PDF/DOCX resume parsing, and multi-LLM AI fallback routing.",
+      "Built the React 19 and Recharts frontend, Express 5 API, custom candidate admin dashboard, parallel multi-provider job aggregation, PDF/DOCX resume parsing, and multi-LLM AI fallback routing.",
     screenshotPlaceholder:
       "Screenshot of the ApplyHub job feed and ATS compatibility view.",
     image: "/applyhub.png",
@@ -298,13 +298,13 @@ export const projects: ProjectItem[] = [
     title: "InterviewCoach AI",
     repoName: "interviewCoach",
     subtitle:
-      "Voice-enabled mock interview platform grounded in the candidate's resume and target job description.",
-    category: "AI & Cloud Application",
+      "Voice-enabled AI application providing adaptive mock interview practice, spoken speech-to-text evaluation, and contextual question synthesis.",
+    category: "AI Application & Cloud Platform",
     status: "Live Application",
     intendedUsers:
       "Students, fresh graduates, and job applicants practicing spoken technical and behavioral interviews.",
     personalImplementation:
-      "Built the React 19 interface, Express backend, MongoDB Atlas persistence, resume/JD parser, and AWS integration (Bedrock, S3, Transcribe, and Polly).",
+      "Engineered the React 19 interface, Express backend, MongoDB Atlas persistence, resume/JD parser, and multi-cloud AI integration (Amazon Bedrock, Google Gemini, AWS S3, Transcribe, and Polly).",
     screenshotPlaceholder:
       "Screenshot of the InterviewCoach AI mock interview interface.",
     image: "/interview-coach.png",

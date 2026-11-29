@@ -24,9 +24,9 @@ import { GitHubIcon, LinkedInIcon, LeetCodeIcon, XTwitterIcon } from "@/componen
 const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: "About Sanesh Kumar — Full Stack Developer & AI Systems Engineer",
+  title: "About Sanesh Kumar — Full Stack Developer in Bihar | Freelance Web Developer",
   description:
-    "Learn about Sanesh Kumar: B.Tech CSE student at Government Engineering College Lakhisarai (2023–2027, CGPA 8.2), Full Stack Developer Intern at Maincrafts Technology, and builder of business web systems and AI applications.",
+    "Learn about Sanesh Kumar: Full Stack Developer in Bihar and Freelance Web Developer in India. B.Tech CSE at GEC Lakhisarai, Maincrafts Technology intern, and builder of school websites, custom admin dashboards, and AI applications.",
   alternates: {
     canonical: "/about",
   },
@@ -226,6 +226,74 @@ export default function AboutPage() {
                   </ul>
                 </div>
               ) : null}
+            </div>
+          </section>
+
+          {/* Freelance Services & Regional Engineering Presence */}
+          <section className="editorial-card mt-10 rounded-2xl p-6 sm:p-10">
+            <div className="flex items-center gap-3">
+              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-champagne">
+                <Briefcase className="h-5 w-5 text-espresso" aria-hidden="true" />
+              </div>
+              <div>
+                <h2 className="font-serif text-2xl text-espresso">
+                  Freelance Web Development in India &amp; Regional Engineering
+                </h2>
+                <p className="text-xs text-muted-brown">
+                  Full Stack Developer in Bihar delivering dependable solutions for schools, businesses &amp; founders
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-6 space-y-4 text-sm leading-relaxed text-muted-brown sm:text-base">
+              <p>
+                Based in Bihar, India, I operate as an independent Full Stack Developer and Freelance Web Developer delivering end-to-end web applications, custom management dashboards, and practical AI integrations. I combine academic engineering rigor from Government Engineering College Lakhisarai with hands-on production experience.
+              </p>
+              <div className="grid grid-cols-1 gap-4 pt-2 sm:grid-cols-2">
+                <div className="rounded-xl border border-taupe/45 bg-ivory/70 p-5">
+                  <h3 className="font-serif text-lg text-espresso">School Website Development</h3>
+                  <p className="mt-1 text-xs leading-relaxed text-muted-brown">
+                    Specialized educational portal development for CBSE and ICSE schools in India, empowering non-technical administrators with dynamic noticeboards, galleries, and admission inquiries.
+                  </p>
+                  <Link href="/projects/ss-global-public-school" className="mt-3 inline-flex items-center gap-1 text-xs font-medium text-espresso hover:underline">
+                    <span>Explore S.S. Global Public School case study</span>
+                    <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                  </Link>
+                </div>
+
+                <div className="rounded-xl border border-taupe/45 bg-ivory/70 p-5">
+                  <h3 className="font-serif text-lg text-espresso">Custom Admin Dashboards</h3>
+                  <p className="mt-1 text-xs leading-relaxed text-muted-brown">
+                    Bespoke back-office management interfaces with Role-Based Access Control (RBAC), database indexing, and activity tracking to replace fragile spreadsheets.
+                  </p>
+                  <Link href="/projects/applyhub" className="mt-3 inline-flex items-center gap-1 text-xs font-medium text-espresso hover:underline">
+                    <span>Explore ApplyHub dashboard case study</span>
+                    <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                  </Link>
+                </div>
+
+                <div className="rounded-xl border border-taupe/45 bg-ivory/70 p-5">
+                  <h3 className="font-serif text-lg text-espresso">AI Application Development</h3>
+                  <p className="mt-1 text-xs leading-relaxed text-muted-brown">
+                    Engineering reliable generative AI workflows with Google Gemini and OpenAI, backed by strict Zod schema validation and document parsing.
+                  </p>
+                  <Link href="/projects/interviewcoach-ai" className="mt-3 inline-flex items-center gap-1 text-xs font-medium text-espresso hover:underline">
+                    <span>Explore InterviewCoach AI case study</span>
+                    <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                  </Link>
+                </div>
+
+                <div className="rounded-xl border border-taupe/45 bg-ivory/70 p-5">
+                  <h3 className="font-serif text-lg text-espresso">Direct Freelance Collaboration</h3>
+                  <p className="mt-1 text-xs leading-relaxed text-muted-brown">
+                    Upfront scoping, milestone delivery, transparent communication, and 100% client ownership of the final codebase and database without agency markup.
+                  </p>
+                  <Link href="/#contact" className="mt-3 inline-flex items-center gap-1 text-xs font-medium text-espresso hover:underline">
+                    <span>Inquire about a new project</span>
+                    <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                  </Link>
+                </div>
+              </div>
             </div>
           </section>
 

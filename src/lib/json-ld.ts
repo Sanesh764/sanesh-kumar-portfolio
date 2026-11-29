@@ -29,7 +29,11 @@ export function getPersonSchema(baseUrl: string) {
       },
     },
     knowsAbout: [
-      "Full Stack Web Development",
+      "Full Stack Web Development in Bihar",
+      "Freelance Web Development in India",
+      "School Website Development",
+      "Custom Admin Dashboard Development",
+      "AI Application Development",
       "Next.js",
       "React",
       "TypeScript",
@@ -37,9 +41,50 @@ export function getPersonSchema(baseUrl: string) {
       "Express.js",
       "MongoDB",
       "REST APIs",
-      "Artificial Intelligence",
       "Docker",
     ],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Freelance Web Engineering Services",
+      itemListElement: [
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "School Websites & Educational CMS",
+            description:
+              "Custom educational portals and administrative dashboards for CBSE and ICSE schools in India.",
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Custom Admin Dashboards & Systems",
+            description:
+              "Bespoke operational dashboards with role-based access control, analytics, and workflow automation.",
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Full-Stack Web Development",
+            description:
+              "End-to-end web engineering with Next.js, React, Node.js, Express, and cloud deployments.",
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "AI Application Development & Automation",
+            description:
+              "Practical generative AI applications integrating Google Gemini, OpenAI, and AWS Bedrock.",
+          },
+        },
+      ],
+    },
     sameAs: socialLinks.map((s) => s.url),
   };
 }

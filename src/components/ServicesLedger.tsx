@@ -26,23 +26,22 @@ export function ServicesLedger() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           index="01"
-          label="Services"
-          title="Practical software solutions tailored to your goals."
-          description="Select a service below to see who it helps, what is included, and real project proof."
+          label="Services &amp; Capabilities"
+          title="Full-stack engineering &amp; freelance web development."
+          description="From school websites and custom admin dashboards to full-stack systems and AI applications. Select a service below to see deliverables and real project proof."
         />
 
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
           <Reveal className="lg:col-span-4">
             <div className="rounded-xl border border-taupe/50 bg-cream/60 p-6 sm:p-7 lg:sticky lg:top-24">
               <p className="text-xs font-medium tracking-[0.12em] uppercase text-muted-brown">
-                How I Work With Clients
+                Freelance Web Developer · India &amp; Remote
               </p>
               <h3 className="mt-3 font-serif text-2xl leading-snug text-espresso">
-                From school portals to custom AI-enabled web applications.
+                Direct, dependable freelance engineering without agency overhead.
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-muted-brown">
-                Every project starts with a clear written scope, milestone
-                reviews, and full ownership of your deployed code and data.
+                As a freelance web developer based in Bihar, India, I work directly with business owners, founders, and institutions. Every project features milestone delivery, clean production code, and complete client ownership of data and deployment.
               </p>
               <a
                 href="#contact"
