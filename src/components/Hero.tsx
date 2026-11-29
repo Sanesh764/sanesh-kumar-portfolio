@@ -18,7 +18,7 @@ export function Hero() {
           {/* Left 7 columns: Editorial introduction */}
           <Reveal className="lg:col-span-7">
             <p className="text-xs font-medium tracking-[0.14em] uppercase text-muted-brown sm:text-sm">
-              {personalInfo.positioning}
+              Sanesh Kumar · {personalInfo.positioning}
             </p>
 
             <h1 className="mt-5 font-serif text-[clamp(2.35rem,5.2vw,4rem)] leading-[1.08] tracking-tight text-espresso">
@@ -104,7 +104,7 @@ export function Hero() {
                 <div className="relative aspect-[4/4.5] w-full overflow-hidden rounded-lg bg-cream">
                   <Image
                     src="/sanesh-editorial.png"
-                    alt="Sanesh Kumar — Full Stack Developer"
+                    alt="Sanesh Kumar — Full Stack Developer & AI Systems Engineer"
                     fill
                     priority
                     sizes="(max-width: 768px) 100vw, 420px"

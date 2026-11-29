@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { DM_Sans, DM_Serif_Display, IBM_Plex_Mono } from "next/font/google";
 import { getSiteUrl } from "@/lib/site-url";
+import { getPersonSchema, getWebsiteSchema } from "@/lib/json-ld";
 import "./globals.css";
 
 const dmSerif = DM_Serif_Display({
@@ -33,20 +34,23 @@ export const metadata: Metadata = {
   },
   title: {
     default:
-      "Sanesh Kumar — Full Stack Developer, AI-Enabled Applications & Business Web Systems",
+      "Sanesh Kumar — Full Stack Developer | AI Applications | Bihar, India",
     template: "%s | Sanesh Kumar",
   },
   description:
-    "I build websites, management systems, and AI-enabled web applications that help schools, businesses, and founders work more efficiently.",
+    "Official portfolio of Sanesh Kumar, Full Stack Developer and AI Systems Engineer from Bihar, India. Specializing in Next.js, Node.js, Express, MongoDB, custom CMS dashboards, and AI integrations.",
   keywords: [
     "Sanesh Kumar",
-    "Full Stack Developer",
+    "Sanesh Kumar Portfolio",
+    "Sanesh Kumar Full Stack Developer",
+    "Sanesh Kumar Web Developer",
+    "Sanesh Kumar AI Developer",
+    "Sanesh Kumar Bihar",
+    "Full Stack Developer Bihar",
+    "Next.js Developer India",
+    "MERN Stack Developer",
     "Business Web Systems",
-    "School Website and CMS",
-    "Custom Admin Dashboard",
-    "AI Integration",
-    "Next.js",
-    "MERN Stack",
+    "AI-Enabled Applications",
   ],
   authors: [{ name: "Sanesh Kumar", url: "https://github.com/Sanesh764" }],
   creator: "Sanesh Kumar",
@@ -58,25 +62,34 @@ export const metadata: Metadata = {
     title:
       "Sanesh Kumar — Full Stack Developer, AI-Enabled Applications & Business Web Systems",
     description:
-      "Engineering ideas into meaningful digital experiences. Explore client services, featured projects, and start a project.",
+      "Engineering ideas into meaningful digital experiences. Explore client services, featured projects, and get in touch with Sanesh Kumar.",
     images: [
       {
         url: "/sanesh-editorial.png",
-        alt: "Sanesh Kumar — Full Stack Developer",
+        width: 1200,
+        height: 630,
+        alt: "Sanesh Kumar — Full Stack Developer & AI Systems Engineer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
     creator: "@Sanesh847",
-    title: "Sanesh Kumar — Full Stack Developer & Business Web Systems",
+    title: "Sanesh Kumar — Full Stack Developer & AI Systems Engineer",
     description:
-      "I build websites, management systems, and AI-enabled web applications for businesses and founders.",
+      "Full Stack Developer building websites, administrative portals, and AI-powered systems.",
     images: ["/sanesh-editorial.png"],
   },
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
 };
 
@@ -87,12 +100,21 @@ export const viewport: Viewport = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
+  const personSchema = getPersonSchema(siteUrl);
+  const websiteSchema = getWebsiteSchema(siteUrl);
+
   return (
     <html
       lang="en"
       className={`${dmSerif.variable} ${dmSans.variable} ${ibmPlexMono.variable} h-full antialiased`}
     >
       <body className="min-h-full bg-cream text-espresso font-sans flex flex-col">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify([personSchema, websiteSchema]),
+          }}
+        />
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-md focus:bg-espresso focus:px-4 focus:py-2 focus:text-xs focus:font-medium focus:text-ivory"

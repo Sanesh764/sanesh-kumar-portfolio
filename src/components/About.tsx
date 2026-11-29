@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import { aboutContent, personalInfo } from "@/data/profile";
 import { skillGroups } from "@/data/skills";
 import { SectionHeader } from "@/components/SectionHeader";
@@ -83,6 +85,15 @@ export function About() {
                   </li>
                 ))}
               </ul>
+              <div className="mt-6">
+                <Link
+                  href="/about"
+                  className="inline-flex min-h-[44px] items-center gap-2 rounded-md border border-taupe bg-ivory px-5 py-2.5 text-sm font-medium text-espresso transition-colors hover:bg-champagne/40"
+                >
+                  <span>Read Full Biography &amp; Academic Background</span>
+                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              </div>
             </div>
           </Reveal>
         </div>

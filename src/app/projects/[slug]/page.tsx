@@ -16,6 +16,8 @@ import { getProjectBySlug, projects } from "@/data/projects";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { GitHubIcon } from "@/components/BrandIcons";
+import { getSiteUrl } from "@/lib/site-url";
+import { getProjectSchema } from "@/lib/json-ld";
 
 function publicAssetExists(assetPath: string): boolean {
   const relative = assetPath.replace(/^\/+/, "");
@@ -40,9 +42,36 @@ export async function generateMetadata({
     return { title: "Project Not Found" };
   }
 
+  const baseUrl = getSiteUrl();
+  const canonicalUrl = `/projects/${project.slug}`;
+  const ogImage = project.image ? project.image : "/sanesh-editorial.png";
+  const title = `${project.title} — ${project.category}`;
+  const description = `${project.subtitle} Designed and built by Sanesh Kumar using ${project.stack.slice(0, 4).join(", ")}.`;
+
   return {
-    title: project.title,
-    description: project.subtitle,
+    title,
+    description,
+    alternates: {
+      canonical: canonicalUrl,
+    },
+    openGraph: {
+      type: "article",
+      url: `${baseUrl}${canonicalUrl}`,
+      title: `${project.title} | Sanesh Kumar Case Study`,
+      description,
+      images: [
+        {
+          url: ogImage,
+          alt: `${project.title} — Architecture & Screenshot`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${project.title} | Sanesh Kumar`,
+      description,
+      images: [ogImage],
+    },
   };
 }
 
@@ -59,6 +88,8 @@ export default async function ProjectDetailPage({
     notFound();
   }
 
+  const baseUrl = getSiteUrl();
+  const projectSchema = getProjectSchema(baseUrl, project);
   const nextProject = projects[(currentIndex + 1) % projects.length];
   const slots = project.screenshotSlots ?? [];
 
@@ -66,6 +97,12 @@ export default async function ProjectDetailPage({
     <>
       <Navbar />
       <main id="main-content" className="flex-1 bg-cream py-12 sm:py-16 lg:py-20">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(projectSchema),
+          }}
+        />
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <Link
             href="/#projects"

@@ -9,16 +9,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const projectRoutes: MetadataRoute.Sitemap = projects.map((project) => ({
     url: `${baseUrl}/projects/${project.slug}`,
     lastModified,
-    changeFrequency: "monthly",
-    priority: project.tier === "flagship" ? 0.9 : 0.7,
+    changeFrequency: "weekly",
+    priority: project.tier === "flagship" ? 0.9 : 0.8,
   }));
 
   return [
     {
       url: baseUrl,
       lastModified,
+      changeFrequency: "weekly",
+      priority: 1.0,
+    },
+    {
+      url: `${baseUrl}/about`,
+      lastModified,
       changeFrequency: "monthly",
-      priority: 1,
+      priority: 0.9,
     },
     ...projectRoutes,
   ];

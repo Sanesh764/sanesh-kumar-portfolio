@@ -20,7 +20,7 @@ export const navItems: NavItem[] = [
   { label: "Home", href: "/#home", id: "home" },
   { label: "Services", href: "/#services", id: "services" },
   { label: "Projects", href: "/#projects", id: "projects" },
-  { label: "About", href: "/#about", id: "about" },
+  { label: "About", href: "/about", id: "about" },
   { label: "Contact", href: "/#contact", id: "contact" },
 ];
 
